@@ -1,0 +1,87 @@
+body {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10px;
+  padding: 15px;
+  font-family: system-ui, Arial, sans-serif;
+  background: #eee9e9;
+  justify-content: center;
+  }
+
+.board {
+  display: flex;
+  gap: 1rem;         
+  align-items: flex-start;
+  justify-content: flex-start; 
+}
+
+  h1{
+    flex-basis: 100%; 
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+
+
+.ToDo,
+.InProgress,
+.Done {
+  border: 2px solid;
+  border-radius: 12px;
+  width: 250px;        
+  padding: 8px;
+  box-sizing: border-box;
+  background-color: rgb(156, 203, 225);
+  display: block;
+  margin-bottom: 0;     
+}
+
+.InProgress > h2, .Done > h2 {
+  text-decoration: underline;
+  
+}
+
+.column > h2{
+  text-decoration: underline;
+}
+
+  .inputarea {
+  display: flex;
+  margin-top: 10px;
+  gap: 5px;
+}
+
+.taskinput {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #777;
+  border-radius: 4px;
+}
+
+.ΑddΒtn {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 4px;
+  background: black;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.task-input {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid #777;
+  border-radius: 4px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 8px;
+  margin-bottom: 6px;
+}
+
+
+
+
